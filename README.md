@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Vinayaka Bankapur</h1>
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Python+Developer;Flask+Lover;Open+Source+Enthusiast&center=true&width=500&height=50">
+ <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer:Learning+Python;learning+java:Flask;learnig+JDBC&center=true&width=500&height=50">
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 - 🔭 I’m currently working on **Web Development Projects**
--  🌱 I’m learning **Flask, APIs, JavaScript**
+-  🌱 I’m learning **Flask, APIs, Java**
 - 💬 Ask me about **Python, HTML, CSS**
 - - ⚡ Fun fact: *I love building cool projects 😎*
 
@@ -23,20 +23,6 @@
  <img src="https://github-readme-stats.vercel.app/api?username=vinayaka1116&show_icons=true&theme=radical" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinayaka1116&theme=radical" width="48%" />
 </p>
-
-### 💻 Top Languages
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinayaka1116&layout=compact&theme=radical" />
-</p>
-
-### 🏆 GitHub Trophies
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=vinayaka1116&theme=radical&no-frame=true&margin-w=15" />
-</p>
-
-## 🐍 Contribution Snake
-![snake gif](https://github.com/vinayaka1116/vinayaka1116/blob/output/github-contribution-grid-snake.svg)
----
 
 ### 📫 Connect with me
 <p align="center">
