@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Vinayaka Bankapur</h1>
+<h1 align="center">Hi 👋, I'm Vinayaka</h1>
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer:Learning+Python;learning+java:Flask;learnig+JDBC&center=true&width=500&height=50">
+ <img src="https://readme-typing-svg.herokuapp.com/?lines=:Learning+java;learning+java:Flask;learnig+JDBC&center=true&width=500&height=50">
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
@@ -10,7 +10,7 @@
 ### 👨‍💻 About Me
 - 🔭 I’m currently working on **Web Development Projects**
 -  🌱 I’m learning **Flask, APIs, Java**
-- 💬 Ask me about **Python, HTML, CSS**
+- 💬 Ask me about **java, HTML, CSS**
 - - ⚡ Fun fact: *I love building cool projects 😎*
 
 ### 🚀 Tech Stack
