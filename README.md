@@ -117,10 +117,30 @@ Updates automatically.
 
 ## 📈 Activity Overview
 
-<table>
+<table align="center">
 <tr>
-<td width="50%"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vinayaka1116&theme=tokyo-night&area=true" width="100%" alt="Daily contributions, last month"></td>
-<td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vinayaka1116&theme=tokyonight" width="100%" alt="Contributions in the last year"></td>
+
+<td align="center">
+
+<img 
+  src="https://github.pumbas.net/api/contributions/vinayaka1116?colour=00F7FF&bgColour=1A1B27&dotColour=FFFFFF"
+  width="400"
+  height="350"
+  alt="GitHub Contribution Line Graph"
+/>
+
+</td>
+
+<td align="center">
+
+<img 
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vinayaka1116&theme=tokyonight"
+  width="400"
+  height="350"
+/>
+
+</td>
+
 </tr>
 </table>
 
